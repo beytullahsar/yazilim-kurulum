@@ -1,0 +1,1 @@
+2009 yılında hayata geçen Bitcoin, ilk kripto para birimiydi ve hala en çok işlem gören kripto para birimi olmaya devam ediyor. Bu para birimi Satoshi Nakamoto (kesin kimliği hala bilinmeyen bir kişinin veya grubun takma adı olduğu sanılıyor) tarafından geliştirildi.
