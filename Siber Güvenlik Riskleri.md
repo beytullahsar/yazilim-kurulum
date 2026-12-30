@@ -1,0 +1,1 @@
+Kripto paralar doğrudan dijital ortamlarda saklandığı için kötü niyetli yazılımlar, kimlik avı saldırıları ve cüzdan erişimlerine yönelik tehditler söz konusudur. Özel anahtarların kaybedilmesi durumunda varlıklara erişim tamamen kaybedilebilir. Donanım cüzdanlar ve iki faktörlü kimlik doğrulama gibi önlemler bu riskleri azaltabilir.

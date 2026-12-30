@@ -1,0 +1,1 @@
+Düşük hacimli kripto para birimleri, fiyatların kolaylıkla manipüle edilebildiği ortamlara açık olabilir. Yüksek hacimli işlemler ya da spekülatif yönlendirmeler, kısa süre içinde fiyatların yapay biçimde yükselmesine ya da düşmesine neden olabilir.

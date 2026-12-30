@@ -1,0 +1,1 @@
+Kripto para piyasaları, geleneksel varlık sınıflarına kıyasla çok daha yüksek fiyat oynaklığı gösterir. Günlük bazda ciddi değer artışları veya düşüşleri yaşanabilir. Bu durum, yatırımcılar açısından hem yüksek kazanç hem de ani kayıplar anlamına gelebilir.
